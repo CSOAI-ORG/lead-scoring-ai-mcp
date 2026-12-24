@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 [project]
 name = "lead-scoring-ai-mcp"
-version = "1.0.9"
+version = "1.0.10"
 readme = "README.md"
 description = "Lead Scoring Ai tools for AI agents. Capabilities: score lead, add lead, update lead activity. Built by MEOK AI Labs."
 license = {file = "LICENSE"}
@@ -25,8 +25,8 @@ packages = ["."]
 only-include = ["server.py", "auth_middleware.py"]
 
 [project.scripts]
-lead-scoring-ai-mcp = "server:main"
-lead_scoring_ai_mcp = "server:main"
+lead-scoring-ai-mcp = "lead_scoring_ai_mcp.server:main"
+lead_scoring_ai_mcp = "lead_scoring_ai_mcp.server:main"
 
 [tool.pytest.ini_options]
 asyncio_mode = "auto"
@@ -46,3 +46,6 @@ warn_return_any = true
 warn_unused_Configs = true
 disallow_untyped_defs = true
 
+
+[tool.setuptools]
+packages = ["lead_scoring_ai_mcp"]
